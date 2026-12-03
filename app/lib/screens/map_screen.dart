@@ -246,7 +246,9 @@ class _MapScreenState extends State<MapScreen> {
     return Column(
       children: [
         Expanded(
-          child: FlutterMap(
+          child: ColoredBox(
+            color: const Color(0xFFD7E8D0),
+            child: FlutterMap(
             mapController: _mapController,
             options: MapOptions(
               initialCenter: const LatLng(AppConfig.franceCenterLat, AppConfig.franceCenterLng),
@@ -287,6 +289,7 @@ class _MapScreenState extends State<MapScreen> {
                   ),
                 ]),
             ],
+          ),
           ),
         ),
         SafeArea(
